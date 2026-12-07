@@ -1,0 +1,36 @@
+after pressing some website in the site ..what happens ..?
+
+DNS-domin name system
+
+browser understand domine name 
+computer uses IP addressess
+
+browsers discover the request website is hosted
+
+browser has the servers IP address  - it will establish the connection
+
+eg ur are calling
+finding phone number is is dns
+call and connecting is establing the connection 
+talking to them is http
+
+
+https are two types -  tcp(transmission control protocol ) - SYN , SYN-ACK ,ACK ( three way handshake )
+                      tls(transport layer security) Encuryption ,authentication ,integrity
+
+browser send an http request to the server 
+        It comtain - Http method 
+                      url path
+                      headers
+                      cookies
+                      request body
+
+server side processing - it will process the application and communicate with the databases  and prepare the responses
+
+HTTP responses - server send the responses again to the browers(html or json anything will be presented)
+                status code (200,404,500)
+                responses header 
+                responses body
+
+   
+                
