@@ -1,0 +1,15 @@
+class Solution:
+  def getConcatenation(self,nums):
+    ans = num + num
+    return ans
+
+nums = [1,2,3,4]
+
+obj = solution ()
+result = obj.getConcatenation(nums)
+
+print(result)
+
+
+output : [1,2,3,4,1,2,3,4]
+
