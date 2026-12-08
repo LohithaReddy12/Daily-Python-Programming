@@ -1,4 +1,4 @@
-even or odd
+**even or odd**
 
 num = int(input("Enter the number:")
 if n% 2 ==0:
@@ -8,4 +8,13 @@ else:
 
 
 
+**laregst number**
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+if a > b:
+    print("First number is largest")
+else:
+    print("Second number is largest")
   
