@@ -1,3 +1,5 @@
+**Concatenation***
+
 class Solution:
   def getConcatenation(self,nums):
     ans = num + num
@@ -15,4 +17,21 @@ output : [1,2,3,4,1,2,3,4]
 
 solution is the class
 def is the defines the function
+
+
+
+
+**duplicate**
+
+nums = [1,2,3,3]
+for i in range(len(nums)):
+  for j in range(i+1,len(nums)):
+    if nums[i] == nums[j]:
+      print(True)
+      break
+  else:
+      continue
+  break
+else:
+  print(False)
 
