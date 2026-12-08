@@ -12,7 +12,7 @@ browser has the servers IP address  - it will establish the connection
 eg ur are calling
 finding phone number is is dns
 call and connecting is establing the connection 
-talking to them is http
+talking to them is http(HyperText Transfer Protocol).
 
 
 https are two types -  tcp(transmission control protocol ) - SYN , SYN-ACK ,ACK ( three way handshake )
